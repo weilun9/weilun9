@@ -1,35 +1,24 @@
 # Lawrance Tan Wei Lun
 
-AI Engineer based in Johor Bahru, Malaysia. I build LLM applications that can be measured and trusted:
-retrieval-augmented generation that cites its sources, and AI agents that automate routine work while
-handing risky decisions to people.
+AI Engineer in Johor Bahru, Malaysia. I build LLM systems that cite their sources, keep humans in the loop
+for risky decisions, and are measured before they ship.
 
-Final-year Computer Science & IT student at Massey University (taught at PSB Academy Singapore), graduating
-March 2027. Open to AI engineering internships from November 2026 and full-time roles from January 2027,
-in Johor Bahru or Singapore.
+Final-year CS & IT, Massey University (graduating March 2027). Open to AI engineering internships now
+and full-time roles from January 2027 · [Portfolio](https://lawrancetan.vercel.app)
 
-## Featured projects
+## Projects
 
-**[grounded-rag](https://github.com/weilun9/grounded-rag)**: document Q&A that answers only with cited sources, or refuses.
-Hybrid retrieval (Chroma embeddings + BM25, fused with Reciprocal Rank Fusion and re-ranked by a cross-encoder)
-inside a LangGraph pipeline with a citation check. On a 45-question benchmark with a local 9B model:
-88.6% answer accuracy, 96.5% citation precision, 10/10 unanswerable questions refused.
-FastAPI, Docker, GitHub Actions CI.
+- **[Doc2Excel](https://github.com/weilun9/doc2excel-app)**: invoice and receipt photos to checked Excel workbooks, with offline OCR and LLM table extraction.
+- **[AI Butler ERP](https://github.com/weilun9/ai-erp)** ([demo](https://ai-butler-erp.vercel.app)): retail ERP with LHDN e-invoicing and an AI assistant that drafts, while people confirm.
+- **[grounded-rag](https://github.com/weilun9/grounded-rag)**: cited document Q&A with hybrid retrieval; 96.5% citation precision, refuses what it can't answer.
+- **[ar-collections-agent](https://github.com/weilun9/ar-collections-agent)**: collections agent with guardrails enforced outside the model.
+- **[agentic-architect-challenge](https://github.com/weilun9/agentic-architect-challenge)**: three LangGraph agents with escalation and hallucination checks; 85 tests in CI.
+- **[autonomous-coding-agent](https://github.com/weilun9/autonomous-coding-agent)**: Claude Agent SDK loop from spec to reviewed commit, with human approval before push.
+- **[steel-defect-cv](https://github.com/weilun9/steel-defect-cv)**: steel defect classification, OpenCV baselines vs MobileNetV2 with TFLite export and Grad-CAM.
 
-**[ar-collections-agent](https://github.com/weilun9/ar-collections-agent)**: an accounts-receivable follow-up agent
-with its guardrails outside the model. It ranks overdue invoices by risk and sends reminders over WhatsApp and
-Gmail with Slack alerts, using a rule engine that can only tighten decisions, pre-approved message templates only,
-a 48-hour window for a person to take over, and an LLM limited to summaries that are rejected if they contain
-numbers not in the records. Built on simulated data, dry-run by default; 63 tests.
+## Stack
 
-**[autonomous-coding-agent](https://github.com/weilun9/autonomous-coding-agent)**: a Claude Agent SDK loop from
-requirements to a reviewed git commit, with a tool allow-list and human approval before any push or publish.
-
-## Tools I use
-
-Python · FastAPI · LangGraph · LangChain · Chroma · sentence-transformers · Ollama · Claude / OpenAI APIs ·
-Docker · GitHub Actions · AWS (Lambda, DynamoDB, IoT Core, CloudFormation) · SQL · TypeScript / Next.js
-
-## Languages
+Python · FastAPI · LangGraph · RAG (Chroma, pgvector, BM25) · Claude / OpenAI APIs · MCP · OpenCV · TensorFlow ·
+PostgreSQL · Docker · GitHub Actions · AWS · TypeScript / React
 
 English · Mandarin · Malay
