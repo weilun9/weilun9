@@ -1,6 +1,6 @@
 # Lawrance Tan Wei Lun
 
-AI Engineer in Johor Bahru, Malaysia. I build LLM systems that cite their sources, keep humans in the loop
+Graduate AI Engineer in Johor Bahru, Malaysia. I build LLM systems that cite their sources, keep humans in the loop
 for risky decisions, and are measured before they ship.
 
 Final-year CS & IT, Massey University (graduating March 2027). Open to AI engineering internships now
